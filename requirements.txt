@@ -1,0 +1,6 @@
+aiogram
+langchain
+langchain-anthropic
+anthropic
+gitpython
+python-dotenv

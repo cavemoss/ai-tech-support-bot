@@ -1,0 +1,13 @@
+services:
+  bot:
+    build: .
+    restart: unless-stopped
+    env_file:
+      - .env
+    volumes:
+      - ./repos:/app/repos
+      - ./logs:/app/logs
+      - ./products.json:/app/products.json:ro
+      - ~/.ssh/id_rsa:/root/.ssh/id_rsa:ro
+    environment:
+      PYTHONUNBUFFERED: "1"

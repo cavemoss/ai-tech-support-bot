@@ -1,0 +1,20 @@
+{
+  "products": [
+    {
+      "name": "ProductX",
+      "description": "Example product with React frontend and Python backend",
+      "repos": [
+        {
+          "role": "frontend",
+          "url": "git@github.com:your-org/productx-frontend.git",
+          "branch": "main"
+        },
+        {
+          "role": "backend",
+          "url": "git@github.com:your-org/productx-backend.git",
+          "branch": "main"
+        }
+      ]
+    }
+  ]
+}
